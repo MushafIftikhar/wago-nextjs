@@ -18,7 +18,7 @@ export default function HomePage() {
         </a>
 
         <ul className="nav-links">
-            <li><a href="#" className="active">Features</a></li>
+            <li><a href="#">Features</a></li>
             <li><a href="#">How It Works</a></li>
             <li><a href="#">Industries</a></li>
             <li><a href="#">Pricing</a></li>
