@@ -462,7 +462,7 @@ body {
 /* --- Mobile Responsiveness Adjustments --- */
 @media (max-width: 900px) {
     .wago-hero {
-        padding-top: 2rem;
+        padding-top: 7rem;
         min-height: auto;
     }
     .hero-title {
@@ -2137,7 +2137,7 @@ img { max-width: 100%; height: auto; }
     .wago-hero {
         flex-direction: column;
         min-height: auto;
-        padding: 2rem 1rem 4rem; 
+        padding: 7rem 1rem 4rem; 
         text-align: center;
         width: 100%;
         overflow-x: hidden; 
